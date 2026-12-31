@@ -25,6 +25,29 @@ Im Startmenü „GlasLeiste“ öffnen oder auf das Symbol neben der Uhr klicken
 - Stile für die Spotify-App aus dem Microsoft Store: Farbe vom Cover, Cover groß, wie die Leiste, eigene Farbe, Nacht, Neon und Retro
 - kleiner Spotify-Player mit Tasten: Strg + Alt + Pfeile (änderbar). Steht die Musik 7 Sekunden still, klappt er zusammen und ist weg, bis sie weiterspielt
 
+## Hintergrund und Desktop
+
+Unter **Hintergrund** kannst du ab Windows 11 24H2 eines von 13 Motiven oder eigene Fotos auswählen.
+Halte Strg gedrückt, um mehrere Fotos zu markieren. Die Dateien bleiben an ihrem bisherigen Ort.
+Die Bilder wechseln auf Wunsch alle zehn Minuten, stündlich oder täglich. Ein Rechtsklick auf das
+Symbol neben der Uhr bietet „Nächstes Hintergrundbild“ an.
+
+Du kannst die Bewegung ausschalten und den Hintergrund abdunkeln. Verdeckt ein Fenster den
+Bildschirm, pausiert die Bewegung dort. Auch Wallpaper Engine kannst du über die Einstellungen
+ruhen lassen. **Wie bisher** holt deinen bisherigen Hintergrund zurück.
+
+Unter **Desktop** findest du sieben Uhren und fünf Karten für Wetter, Kalender, Notizen, PC-Werte
+und einen Countdown. Sie funktionieren auch mit deinem bisherigen Hintergrund. Bei den mitgelieferten
+Motiven kann die Uhr hinter Bergen oder Bäumen stehen.
+
+- Ziehen verschiebt eine Karte oder Uhr. Das Mausrad ändert ihre Größe. Per Rechtsklick kannst du
+  die Position und Größe zurücksetzen.
+- Zum Schreiben auf die Notiz klicken. Ein Klick daneben speichert sie auf deinem PC.
+- Für das Wetter den Ort eingeben und mit der Eingabetaste bestätigen. [Open-Meteo](https://open-meteo.com/)
+  erhält den Ortsnamen und die zugehörigen Koordinaten. Eigene Fotos und Notizen bleiben auf dem PC.
+- Der Zähler zählt bis Neujahr, Weihnachten oder zu deinem eigenen Datum. Ohne Jahr wiederholt
+  sich der Termin jährlich. In der letzten Minute zeigt er die Sekunden an.
+
 ## Im Spiel
 
 Strg + Alt + I blendet oben links ein, was beim Zocken wichtig ist:
@@ -40,7 +63,6 @@ Das Spiel wird dafür nicht angefasst, die FPS kommen von Windows selbst. Damit 
 ## Extras
 
 - Musik-Wellen, die auf der Leiste im Takt tanzen
-- eine Uhr aus Glas auf dem Desktop
 - Schlaf-Timer: der PC geht in 30 Minuten, 1 oder 2 Stunden von selbst aus. In der letzten Minute kannst du noch absagen
 - eine Taste, die das Mikrofon überall stumm schaltet
 - Tasten, die ein Fenster immer vorn halten oder durchsichtig machen
