@@ -17,11 +17,27 @@ Du suchst dir selbst aus, was du davon benutzt. Es geht auch nur der Player.
 
 Im Startmenü „GlasLeiste“ öffnen oder auf das Symbol neben der Uhr klicken. Dort gibt es:
 
+- fertige Looks zum Anklicken, dein eigener lässt sich als kurzer Code verschicken
 - Symbole durchsichtig-weiß oder in ihren echten Farben
 - welche Teile aus Glas sind, klar oder in einer Farbe
 - wie groß Leiste, Symbole, Anzeigen, Kacheln und Player sind
-- Anzeigen für CPU, GPU, RAM und den Akku von Logitech-Mäusen
+- Anzeigen für CPU, GPU, RAM, Temperatur der Grafikkarte, Internet und den Akku von Logitech-Mäusen
 - Spotify-Player mit Tasten: Strg + Alt + Pfeile (änderbar)
+
+Und unter Extras:
+
+- Musik-Wellen, die auf der Leiste im Takt tanzen
+- Uhrzeit, CPU, GPU, Temperatur und RAM über dem Spiel (Strg + Alt + I)
+- eine Uhr aus Glas auf dem Desktop
+- Schlaf-Timer: der PC geht in 30 Minuten, 1 oder 2 Stunden von selbst aus. In der letzten Minute kannst du noch absagen
+- eine Taste, die das Mikrofon überall stumm schaltet
+- Lautstärke mit dem Mausrad über der Leiste, PC wach halten
+
+## Sparsam
+
+Es ist ein einziges kleines Programm ohne Browser und ohne Zusatzpakete. Im Leerlauf braucht es rund 20 bis 30 MB RAM und fast keine Rechenzeit. Was du nicht einschaltest, läuft auch nicht.
+
+In andere Programme und Spiele wird nichts eingeschleust.
 
 ## Updates
 
