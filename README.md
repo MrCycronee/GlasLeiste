@@ -33,8 +33,8 @@ Die Bilder wechseln auf Wunsch alle zehn Minuten, stündlich oder täglich. Ein 
 Symbol neben der Uhr bietet „Nächstes Hintergrundbild“ an.
 
 Du kannst die Bewegung ausschalten und den Hintergrund abdunkeln. Verdeckt ein Fenster den
-Bildschirm, pausiert die Bewegung dort. Auch Wallpaper Engine kannst du über die Einstellungen
-ruhen lassen. **Wie bisher** holt deinen bisherigen Hintergrund zurück.
+Bildschirm, pausiert die Bewegung dort. Während eines Spiels im Vollbild steht sie überall still.
+Auch Wallpaper Engine kannst du über die Einstellungen ruhen lassen. **Wie bisher** holt deinen bisherigen Hintergrund zurück.
 
 Unter **Desktop** findest du sieben Uhren und fünf Karten für Wetter, Kalender, Notizen, PC-Werte
 und einen Countdown. Sie funktionieren auch mit deinem bisherigen Hintergrund. Bei den mitgelieferten
